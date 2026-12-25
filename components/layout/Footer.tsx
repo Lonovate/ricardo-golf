@@ -1,5 +1,6 @@
 "use client";
 
+import { useState, useEffect } from "react";
 import { Container } from "@/components/ui/Container";
 import { siteConfig } from "@/lib/site-config";
 import type { Locale } from "@/lib/site-config";
@@ -16,7 +17,8 @@ interface FooterProps {
 }
 
 export function Footer({ lang, dict }: FooterProps) {
-  const year = new Date().getFullYear();
+  const [year, setYear] = useState<number | null>(null);
+  useEffect(() => { setYear(new Date().getFullYear()); }, []);
 
   return (
     <footer className="bg-charcoal py-12 text-cream/60">
