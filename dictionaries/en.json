@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "title": "RV Golf — Golf Lessons in Puerto Rico",
+    "description": "Private golf lessons with Ricardo Velázquez in Puerto Rico. Book your 30-minute session."
+  },
+  "nav": {
+    "home": "Home",
+    "history": "History",
+    "programs": "Programs",
+    "video": "Video",
+    "gallery": "Gallery",
+    "booking": "Book",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "bookNow": "Book a Lesson",
+    "language": "ES"
+  },
+  "hero": {
+    "tagline": "Private golf lessons",
+    "title": "Elevate your craft",
+    "subtitle": "30-minute individual sessions with Ricardo Velázquez in Puerto Rico.",
+    "cta": "Book a lesson"
+  },
+  "history": {
+    "label": "Our History",
+    "title": "Ricardo Velázquez",
+    "text": "TODO: Brief instructor biography. Personal story, career path and teaching philosophy."
+  },
+  "programs": {
+    "label": "Services",
+    "title": "Instruction Programs",
+    "items": [
+      {
+        "title": "Private Lesson",
+        "description": "TODO: Description of the 30-minute private lesson. Personalized attention and technical analysis."
+      },
+      {
+        "title": "Swing Analysis",
+        "description": "TODO: Description of the swing analysis service with technology and detailed feedback."
+      },
+      {
+        "title": "On-Course Session",
+        "description": "TODO: Description of guided on-course practice. Game strategy and course management."
+      }
+    ]
+  },
+  "video": {
+    "label": "In action",
+    "title": "See how we teach",
+    "playButton": "Play video"
+  },
+  "gallery": {
+    "label": "Gallery",
+    "title": "Moments on the course",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "booking": {
+    "label": "Reservations",
+    "title": "Schedule your lesson",
+    "subtitle": "Choose the time that works best for you.",
+    "fallback": "The booking calendar will be available soon. In the meantime, contact us directly.",
+    "fallbackCta": "Go to contact"
+  },
+  "social": {
+    "label": "Follow us",
+    "title": "Find us on Instagram",
+    "fallback": "Visit us on Instagram",
+    "followButton": "Follow on Instagram"
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Get in touch",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone (optional)",
+    "message": "Message",
+    "send": "Send message",
+    "sending": "Sending...",
+    "success": "Message sent. We'll get back to you soon.",
+    "error": "There was an error sending your message. Please try again.",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "you@email.com",
+    "phonePlaceholder": "+1 (787) 000-0000",
+    "messagePlaceholder": "Tell us how we can help you..."
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "credit": "Design and technology by"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "draft": "DRAFT — Pending legal review.",
+    "lastUpdated": "Last updated",
+    "intro": "This policy describes how the RV Golf website handles visitor information.",
+    "sections": [
+      {
+        "title": "Contact form",
+        "content": "The contact form sends your name, email, phone (if provided) and message directly to our email. We do not store this information in any database or server."
+      },
+      {
+        "title": "Bookings",
+        "content": "Bookings are processed through Calendly, a third-party service. When using the booking system, you interact directly with Calendly and are subject to their privacy policy."
+      },
+      {
+        "title": "Embedded content",
+        "content": "This site includes embedded content from third parties (Instagram, Calendly). These services may collect data about your visit according to their own privacy policies."
+      },
+      {
+        "title": "Cookies",
+        "content": "This site does not use its own cookies for tracking. Embedded third-party services may set their own cookies."
+      }
+    ]
+  }
+}

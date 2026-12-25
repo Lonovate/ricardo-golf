@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "title": "RV Golf — Clases de Golf en Puerto Rico",
+    "description": "Clases privadas de golf con Ricardo Velázquez en Puerto Rico. Reserva tu sesión de 30 minutos."
+  },
+  "nav": {
+    "home": "Inicio",
+    "history": "Historia",
+    "programs": "Programas",
+    "video": "Video",
+    "gallery": "Galería",
+    "booking": "Reservar",
+    "contact": "Contacto",
+    "privacy": "Privacidad",
+    "bookNow": "Reservar Clase",
+    "language": "EN"
+  },
+  "hero": {
+    "tagline": "Clases privadas de golf",
+    "title": "Perfecciona tu juego",
+    "subtitle": "Sesiones individuales de 30 minutos con Ricardo Velázquez en Puerto Rico.",
+    "cta": "Reservar una clase"
+  },
+  "history": {
+    "label": "Nuestra Historia",
+    "title": "Ricardo Velázquez",
+    "text": "TODO: Breve biografía del instructor. Historia personal, trayectoria y filosofía de enseñanza."
+  },
+  "programs": {
+    "label": "Servicios",
+    "title": "Programas de instrucción",
+    "items": [
+      {
+        "title": "Clase Privada",
+        "description": "TODO: Descripción de la clase privada de 30 minutos. Atención personalizada y análisis técnico."
+      },
+      {
+        "title": "Análisis de Swing",
+        "description": "TODO: Descripción del servicio de análisis de swing con tecnología y retroalimentación detallada."
+      },
+      {
+        "title": "Sesión en Campo",
+        "description": "TODO: Descripción de la práctica guiada en campo. Estrategia de juego y manejo del recorrido."
+      }
+    ]
+  },
+  "video": {
+    "label": "En acción",
+    "title": "Mira cómo enseñamos",
+    "playButton": "Reproducir video"
+  },
+  "gallery": {
+    "label": "Galería",
+    "title": "Momentos en el campo",
+    "close": "Cerrar",
+    "previous": "Anterior",
+    "next": "Siguiente"
+  },
+  "booking": {
+    "label": "Reservas",
+    "title": "Agenda tu clase",
+    "subtitle": "Selecciona el horario que mejor te convenga.",
+    "fallback": "El calendario de reservas estará disponible próximamente. Mientras tanto, contáctanos directamente.",
+    "fallbackCta": "Ir a contacto"
+  },
+  "social": {
+    "label": "Síguenos",
+    "title": "Encuéntranos en Instagram",
+    "fallback": "Visítanos en Instagram",
+    "followButton": "Seguir en Instagram"
+  },
+  "contact": {
+    "label": "Contacto",
+    "title": "Escríbenos",
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "phone": "Teléfono (opcional)",
+    "message": "Mensaje",
+    "send": "Enviar mensaje",
+    "sending": "Enviando...",
+    "success": "Mensaje enviado. Te responderemos pronto.",
+    "error": "Hubo un error al enviar el mensaje. Intenta nuevamente.",
+    "namePlaceholder": "Tu nombre",
+    "emailPlaceholder": "tu@correo.com",
+    "phonePlaceholder": "+1 (787) 000-0000",
+    "messagePlaceholder": "Cuéntanos cómo podemos ayudarte..."
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados.",
+    "privacy": "Política de privacidad",
+    "credit": "Diseño y desarrollo tecnológico por"
+  },
+  "privacy": {
+    "title": "Política de Privacidad",
+    "draft": "BORRADOR — Pendiente de revisión legal.",
+    "lastUpdated": "Última actualización",
+    "intro": "Esta política describe cómo el sitio web de RV Golf maneja la información de los visitantes.",
+    "sections": [
+      {
+        "title": "Formulario de contacto",
+        "content": "El formulario de contacto envía su nombre, correo electrónico, teléfono (si lo proporciona) y mensaje directamente a nuestro correo electrónico. No almacenamos esta información en ninguna base de datos ni servidor."
+      },
+      {
+        "title": "Reservas",
+        "content": "Las reservas se procesan a través de Calendly, un servicio de terceros. Al usar el sistema de reservas, usted interactúa directamente con Calendly y está sujeto a su política de privacidad."
+      },
+      {
+        "title": "Contenido embebido",
+        "content": "Este sitio incluye contenido embebido de terceros (Instagram, Calendly). Estos servicios pueden recopilar datos sobre su visita según sus propias políticas de privacidad."
+      },
+      {
+        "title": "Cookies",
+        "content": "Este sitio no utiliza cookies propias para rastreo. Los servicios de terceros embebidos pueden establecer sus propias cookies."
+      }
+    ]
+  }
+}
