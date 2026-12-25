@@ -1,36 +1,72 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# RV Golf — Ricardo Velazquez Golf
 
-## Getting Started
+Sitio web bilingue (ES/EN) para clases privadas de golf con Ricardo Velazquez en Puerto Rico.
 
-First, run the development server:
+## Requisitos
+
+- Node.js 18+
+- npm
+
+## Instalacion
+
+```bash
+npm install
+```
+
+## Variables de entorno
+
+Copia `.env.example` a `.env.local` y completa los valores:
+
+| Variable                   | Descripcion                        |
+|----------------------------|------------------------------------|
+| `NEXT_PUBLIC_SITE_URL`     | URL publica del sitio              |
+| `NEXT_PUBLIC_CALENDLY_URL` | URL del evento en Calendly         |
+| `RESEND_API_KEY`           | API key de Resend (correo)         |
+| `CONTACT_TO_EMAIL`         | Correo destino del formulario      |
+| `CONTACT_FROM_EMAIL`       | Correo remitente del formulario    |
+
+Sin `RESEND_API_KEY`, el formulario de contacto funciona en modo desarrollo (imprime en consola).
+
+Sin `NEXT_PUBLIC_CALENDLY_URL`, la seccion de reservas muestra un estado de espera con enlace al formulario de contacto.
+
+## Desarrollo
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre [http://localhost:3000](http://localhost:3000). Se redirige automaticamente a `/es` o `/en` segun el idioma del navegador.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Como cambiar textos
 
-To learn more about Next.js, take a look at the following resources:
+Edita los archivos JSON en `dictionaries/`:
+- `dictionaries/es.json` — textos en espanol
+- `dictionaries/en.json` — textos en ingles
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Busca los textos marcados con `TODO:` para localizar contenido provisional.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Como cambiar imagenes y videos
 
-## Deploy on Vercel
+Edita `lib/media.ts`. Cada recurso tiene `src`, `alt` bilingue y dimensiones. Para usar imagenes locales, colocalas en `public/media/` y referencia con `/media/nombre.jpg`.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Si usas un dominio externo diferente a Unsplash, agregalo en `next.config.ts` > `images.remotePatterns`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Estructura
+
+```
+app/[lang]/           Rutas con segmento de idioma
+components/layout/    Header, Footer, MobileNav, LanguageSwitcher, StickyBookingCta
+components/sections/  Secciones de la pagina principal
+components/ui/        Componentes reutilizables
+lib/                  Configuracion, utilidades, integraciones
+dictionaries/         Traducciones ES/EN
+proxy.ts              Redireccion de idioma (reemplaza middleware en Next.js 16)
+```
+# ricardo-golf
