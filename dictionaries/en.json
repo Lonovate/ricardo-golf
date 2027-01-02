@@ -6,10 +6,10 @@
   "nav": {
     "home": "Home",
     "history": "History",
-    "programs": "Programs",
+    "programs": "Classes",
     "video": "Video",
     "gallery": "Gallery",
-    "booking": "Book",
+    "credentials": "Credentials",
     "contact": "Contact",
     "privacy": "Privacy",
     "bookNow": "Book a Lesson",
@@ -27,22 +27,43 @@
     "text": "TODO: Brief instructor biography. Personal story, career path and teaching philosophy."
   },
   "programs": {
-    "label": "Services",
+    "label": "Classes",
     "title": "Instruction Programs",
     "items": [
       {
-        "title": "Private Lesson",
-        "description": "TODO: Description of the 30-minute private lesson. Personalized attention and technical analysis."
+        "key": "kids",
+        "title": "Kids",
+        "duration": "30 or 60 minutes",
+        "detail": "Individual class or 3-pack",
+        "price": "From $30",
+        "cta": "View schedule"
       },
       {
-        "title": "Swing Analysis",
-        "description": "TODO: Description of the swing analysis service with technology and detailed feedback."
+        "key": "adults",
+        "title": "Adults",
+        "duration": "30 or 60 minutes",
+        "detail": "Individual class or 3-pack",
+        "price": "From $50",
+        "cta": "View schedule"
       },
       {
-        "title": "On-Course Session",
-        "description": "TODO: Description of guided on-course practice. Game strategy and course management."
+        "key": "groups",
+        "title": "Groups",
+        "duration": "Ask about duration and pricing for your group.",
+        "detail": "",
+        "price": "",
+        "cta": "Ask via WhatsApp"
       }
-    ]
+    ],
+    "modal": {
+      "title": "Choose your class",
+      "back": "Back to classes",
+      "duration30": "30 minutes",
+      "duration60": "60 minutes",
+      "bookNow": "View available times",
+      "close": "Close"
+    },
+    "whatsappMessage": "Hi, I'm interested in group golf lessons. Could you give me more details about availability, duration, and pricing?"
   },
   "video": {
     "label": "In action",
@@ -56,12 +77,29 @@
     "previous": "Previous",
     "next": "Next"
   },
-  "booking": {
-    "label": "Reservations",
-    "title": "Schedule your lesson",
-    "subtitle": "Choose the time that works best for you.",
-    "fallback": "The booking calendar will be available soon. In the meantime, contact us directly.",
-    "fallbackCta": "Go to contact"
+  "credentials": {
+    "label": "Credentials",
+    "title": "Training & Credentials",
+    "pgtaa": {
+      "name": "PGTAA",
+      "fullName": "Professional Golf Teachers Association of America",
+      "detail": "Associate Member",
+      "year": "2027",
+      "membership": "9478",
+      "cta": "View PGTAA membership",
+      "modalTitle": "PGTAA Membership",
+      "yearLabel": "Membership year",
+      "membershipLabel": "Membership number",
+      "close": "Close"
+    },
+    "pgaCoach": {
+      "name": "PGA.COACH",
+      "fullName": "American Development Model for Industry Users",
+      "detail": "Course completed on June 13, 2025",
+      "cta": "View ADM certificate",
+      "modalTitle": "ADM Certificate",
+      "close": "Close"
+    }
   },
   "social": {
     "label": "Follow us",

@@ -47,8 +47,8 @@ export const programImages: MediaItem[] = [
   {
     src: "https://images.unsplash.com/photo-1593111774240-d529f12cf4bb?w=800&q=80",
     alt: {
-      es: "TODO: Clase privada de golf",
-      en: "TODO: Private golf lesson",
+      es: "Clases de golf para niños",
+      en: "Golf lessons for kids",
     },
     width: 800,
     height: 600,
@@ -56,8 +56,8 @@ export const programImages: MediaItem[] = [
   {
     src: "https://images.unsplash.com/photo-1596727362302-b8d891c42ab8?w=800&q=80",
     alt: {
-      es: "TODO: Analisis de swing",
-      en: "TODO: Swing analysis",
+      es: "Clases de golf para adultos",
+      en: "Golf lessons for adults",
     },
     width: 800,
     height: 600,
@@ -65,8 +65,8 @@ export const programImages: MediaItem[] = [
   {
     src: "https://images.unsplash.com/photo-1540539234-c14a20fb7c7b?w=800&q=80",
     alt: {
-      es: "TODO: Practica en el campo",
-      en: "TODO: On-course practice",
+      es: "Clases grupales de golf",
+      en: "Group golf lessons",
     },
     width: 800,
     height: 600,

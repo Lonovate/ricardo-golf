@@ -5,7 +5,6 @@ import { motion, useMotionValueEvent, useScroll } from "motion/react";
 import { cn } from "@/lib/utils";
 import { siteConfig } from "@/lib/site-config";
 import type { Locale } from "@/lib/site-config";
-import { useCalendly } from "@/lib/useCalendly";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { MobileNav } from "./MobileNav";
 
@@ -15,7 +14,7 @@ interface NavDict {
   programs: string;
   video: string;
   gallery: string;
-  booking: string;
+  credentials: string;
   contact: string;
   bookNow: string;
   language: string;
@@ -30,8 +29,6 @@ export function Header({ lang, dict }: HeaderProps) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const { scrollY } = useScroll();
-  const { openCalendly } = useCalendly();
-
   useMotionValueEvent(scrollY, "change", (latest) => {
     setScrolled(latest > 60);
   });
@@ -53,7 +50,7 @@ export function Header({ lang, dict }: HeaderProps) {
     programs: dict.programs,
     video: dict.video,
     gallery: dict.gallery,
-    booking: dict.booking,
+    credentials: dict.credentials,
     contact: dict.contact,
   };
 
@@ -102,12 +99,12 @@ export function Header({ lang, dict }: HeaderProps) {
               label={dict.language}
             />
 
-            <button
-              onClick={openCalendly}
-              className="ml-2 bg-gold px-5 py-2.5 font-sans text-xs font-medium uppercase tracking-[0.15em] text-charcoal transition-colors hover:bg-sand cursor-pointer"
+            <a
+              href={`/${lang}#programas`}
+              className="ml-2 bg-gold px-5 py-2.5 font-sans text-xs font-medium uppercase tracking-[0.15em] text-charcoal transition-colors hover:bg-sand"
             >
               {dict.bookNow}
-            </button>
+            </a>
           </nav>
 
           <button

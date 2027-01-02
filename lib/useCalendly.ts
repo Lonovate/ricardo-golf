@@ -30,8 +30,8 @@ export function useCalendly() {
     }
   }, []);
 
-  const openCalendly = useCallback(() => {
-    const base = siteConfig.calendlyUrl;
+  const openCalendly = useCallback((eventUrl?: string) => {
+    const base = eventUrl || siteConfig.calendlyUrl;
     if (!base || !window.Calendly) return;
 
     const url = `${base}?hide_event_type_details=1&hide_gdpr_banner=1`;

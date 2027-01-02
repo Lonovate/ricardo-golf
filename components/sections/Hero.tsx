@@ -3,7 +3,6 @@
 import Image from "next/image";
 import { motion } from "motion/react";
 import { heroImage } from "@/lib/media";
-import { useCalendly } from "@/lib/useCalendly";
 import type { Locale } from "@/lib/site-config";
 
 interface HeroDict {
@@ -19,7 +18,9 @@ interface HeroProps {
 }
 
 export function Hero({ lang, dict }: HeroProps) {
-  const { openCalendly } = useCalendly();
+  const scrollToPrograms = () => {
+    document.getElementById("programas")?.scrollIntoView({ behavior: "smooth" });
+  };
 
   return (
     <section
@@ -73,7 +74,7 @@ export function Hero({ lang, dict }: HeroProps) {
             className="mt-10"
           >
             <button
-              onClick={openCalendly}
+              onClick={scrollToPrograms}
               className="inline-block bg-gold px-8 py-4 font-sans text-sm font-medium uppercase tracking-[0.15em] text-charcoal transition-colors hover:bg-sand cursor-pointer"
             >
               {dict.cta}

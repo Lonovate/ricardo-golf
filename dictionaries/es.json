@@ -6,10 +6,10 @@
   "nav": {
     "home": "Inicio",
     "history": "Historia",
-    "programs": "Programas",
+    "programs": "Clases",
     "video": "Video",
     "gallery": "Galería",
-    "booking": "Reservar",
+    "credentials": "Credenciales",
     "contact": "Contacto",
     "privacy": "Privacidad",
     "bookNow": "Reservar Clase",
@@ -27,22 +27,43 @@
     "text": "TODO: Breve biografía del instructor. Historia personal, trayectoria y filosofía de enseñanza."
   },
   "programs": {
-    "label": "Servicios",
+    "label": "Clases",
     "title": "Programas de instrucción",
     "items": [
       {
-        "title": "Clase Privada",
-        "description": "TODO: Descripción de la clase privada de 30 minutos. Atención personalizada y análisis técnico."
+        "key": "kids",
+        "title": "Niños",
+        "duration": "30 o 60 minutos",
+        "detail": "Clase individual o paquete de 3",
+        "price": "Desde $30",
+        "cta": "Ver horarios"
       },
       {
-        "title": "Análisis de Swing",
-        "description": "TODO: Descripción del servicio de análisis de swing con tecnología y retroalimentación detallada."
+        "key": "adults",
+        "title": "Adultos",
+        "duration": "30 o 60 minutos",
+        "detail": "Clase individual o paquete de 3",
+        "price": "Desde $50",
+        "cta": "Ver horarios"
       },
       {
-        "title": "Sesión en Campo",
-        "description": "TODO: Descripción de la práctica guiada en campo. Estrategia de juego y manejo del recorrido."
+        "key": "groups",
+        "title": "Grupos",
+        "duration": "Consulta la duración y el precio para tu grupo.",
+        "detail": "",
+        "price": "",
+        "cta": "Consultar por WhatsApp"
       }
-    ]
+    ],
+    "modal": {
+      "title": "Elige tu clase",
+      "back": "Volver a clases",
+      "duration30": "30 minutos",
+      "duration60": "60 minutos",
+      "bookNow": "Ver horarios disponibles",
+      "close": "Cerrar"
+    },
+    "whatsappMessage": "Hola, me interesa información sobre clases grupales de golf. ¿Podrían darme más detalles sobre disponibilidad, duración y precios?"
   },
   "video": {
     "label": "En acción",
@@ -56,12 +77,29 @@
     "previous": "Anterior",
     "next": "Siguiente"
   },
-  "booking": {
-    "label": "Reservas",
-    "title": "Agenda tu clase",
-    "subtitle": "Selecciona el horario que mejor te convenga.",
-    "fallback": "El calendario de reservas estará disponible próximamente. Mientras tanto, contáctanos directamente.",
-    "fallbackCta": "Ir a contacto"
+  "credentials": {
+    "label": "Credenciales",
+    "title": "Formación y credenciales",
+    "pgtaa": {
+      "name": "PGTAA",
+      "fullName": "Professional Golf Teachers Association of America",
+      "detail": "Miembro asociado",
+      "year": "2027",
+      "membership": "9478",
+      "cta": "Ver membresía PGTAA",
+      "modalTitle": "Membresía PGTAA",
+      "yearLabel": "Año de membresía",
+      "membershipLabel": "Número de membresía",
+      "close": "Cerrar"
+    },
+    "pgaCoach": {
+      "name": "PGA.COACH",
+      "fullName": "American Development Model for Industry Users",
+      "detail": "Curso completado el 13 de junio de 2025",
+      "cta": "Ver certificado ADM",
+      "modalTitle": "Certificado ADM",
+      "close": "Cerrar"
+    }
   },
   "social": {
     "label": "Síguenos",

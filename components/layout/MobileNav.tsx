@@ -3,7 +3,6 @@
 import { motion, AnimatePresence } from "motion/react";
 import { siteConfig } from "@/lib/site-config";
 import type { Locale } from "@/lib/site-config";
-import { useCalendly } from "@/lib/useCalendly";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 
 interface MobileNavProps {
@@ -15,7 +14,6 @@ interface MobileNavProps {
 }
 
 export function MobileNav({ lang, dict, navLabels, open, onClose }: MobileNavProps) {
-  const { openCalendly } = useCalendly();
   return (
     <AnimatePresence>
       {open && (
@@ -58,12 +56,13 @@ export function MobileNav({ lang, dict, navLabels, open, onClose }: MobileNavPro
 
             <div className="flex items-center justify-between border-t border-cream/20 pt-6 pb-4">
               <LanguageSwitcher lang={lang} label={dict.language} />
-              <button
-                onClick={() => { onClose(); openCalendly(); }}
-                className="bg-gold px-6 py-3 font-sans text-sm font-medium uppercase tracking-wide text-charcoal transition-colors hover:bg-sand cursor-pointer"
+              <a
+                href={`/${lang}#programas`}
+                onClick={onClose}
+                className="bg-gold px-6 py-3 font-sans text-sm font-medium uppercase tracking-wide text-charcoal transition-colors hover:bg-sand"
               >
                 {dict.bookNow}
-              </button>
+              </a>
             </div>
           </div>
         </motion.div>

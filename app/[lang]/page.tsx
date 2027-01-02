@@ -7,7 +7,7 @@ import { History } from "@/components/sections/History";
 import { Programs } from "@/components/sections/Programs";
 import { VideoFeature } from "@/components/sections/VideoFeature";
 import { Gallery } from "@/components/sections/Gallery";
-import { Booking } from "@/components/sections/Booking";
+import { Credentials } from "@/components/sections/Credentials";
 import { Social } from "@/components/sections/Social";
 import { Contact } from "@/components/sections/Contact";
 
@@ -42,8 +42,8 @@ export default async function HomePage({
       <Programs lang={locale} dict={dict.programs} />
       <VideoFeature lang={locale} dict={dict.video} />
       <Gallery lang={locale} dict={dict.gallery} />
-      <Booking lang={locale} dict={dict.booking} />
-      <Social dict={dict.social} />
+      <Credentials dict={dict.credentials} />
+      {/* <Social dict={dict.social} /> */}
       <Contact lang={locale} dict={dict.contact} />
     </>
   );
